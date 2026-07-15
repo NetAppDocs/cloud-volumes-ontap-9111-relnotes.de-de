@@ -20,6 +20,7 @@ Zusätzliche Funktionen und Erweiterungen sind ebenfalls in den neuesten Version
 
 
 
+[[9-11-1-p12-8-december-2023]]
 == 9.11.1 P12 (8. Dezember 2023)
 
 Der 9.11.1 P12-Patch ist jetzt für Cloud Volumes ONTAP für alle Cloud-Provider verfügbar. BlueXP fordert Sie auf, Ihre vorhandenen Systeme auf diese Patch-Version zu aktualisieren.
@@ -28,6 +29,7 @@ link:https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/
 
 
 
+[[9-11-1-p6-19-february-2023]]
 == 9.11.1 P6 (19. Februar 2023)
 
 Der 9.11.1 P6-Patch ist nun für Cloud Volumes ONTAP für Azure verfügbar, wenn Sie über einen Connector mit Version 3.9.26 oder neuer verfügen. BlueXP fordert Sie auf, Ihre vorhandenen Systeme auf diese Patch-Version zu aktualisieren.
@@ -36,6 +38,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-11-1-p4-18-december-2022]]
 == 9.11.1 P4 (18. Dezember 2022)
 
 Der Patch 9.11.1 P4 ist jetzt für Cloud Volumes ONTAP für alle Cloud-Provider verfügbar, wenn Sie über einen Connector mit Version 3.9.24 oder höher verfügen. BlueXP fordert Sie auf, Ihre vorhandenen Systeme auf diese Patch-Version zu aktualisieren.
@@ -44,6 +47,7 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-11-1-p3-19-october-2022]]
 == 9.11.1 P3 (19. Oktober 2022)
 
 Der 9.11.1 P3-Patch ist jetzt für Cloud Volumes ONTAP für alle Cloud-Provider verfügbar, wenn Sie über einen Connector mit Version 3.9.22 oder höher verfügen. BlueXP fordert Sie auf, Ihre vorhandenen Systeme auf diese Patch-Version zu aktualisieren.
@@ -52,24 +56,28 @@ https://mysupport.netapp.com/site/products/all/details/cloud-volumes-ontap/downl
 
 
 
+[[9-11-1-ga-1-aug-2022]]
 == GA 9.11.1 (1. August 2022)
 
 Das Release von Cloud Volumes ONTAP 9.11.1 (General Availability, GA) ist jetzt verfügbar. Die GA-Version enthält Bug Fixes.
 
 
 
+[[9-11-1-rc1-7-june-2022]]
 == 9.11.1 RC1 (7. Juni 2022)
 
 Cloud Volumes ONTAP 9.11.1 Release Candidate 1 ist jetzt in AWS, Azure und Google Cloud verfügbar. Diese Version umfasst die folgenden neuen Funktionen und Verbesserungen.
 
 
 
+[[performance-enhancement]]
 === Performance-Verbesserung
 
 Wir haben die Lese-Performance neuer Aggregate, die in 9.11.1 oder höher erstellt wurden, verbessert.
 
 
 
+[[increased-storage-efficiency]]
 === Mehr Storage-Effizienz
 
 Ab Version 9.11.1 enthalten alle neuen Volumes, die für Storage-Effizienz aktiviert sind, eine neue Komprimierungsfunktion, genannt temperaturabhängige Storage-Effizienz. Die Komprimierungsfunktion der vorherigen Generation wird nicht mehr verwendet.
@@ -78,6 +86,7 @@ Temperaturabhängige Storage-Effizienz komprimiert Daten auf Basis der Datentemp
 
 
 
+[[vpc-sharing-in-aws]]
 === VPC-Sharing in AWS
 
 Cloud Volumes ONTAP HA-Paare werden nun in AWS mit VPC-Sharing unterstützt. Die VPC-Freigabe ermöglicht Ihrem Unternehmen, Subnetze mit anderen AWS Konten gemeinsam zu nutzen. Die Vernetzung (VPC, Subnetze und Routingtabellen) befindet sich im VPC-Owner-Konto, während die EC2-Instanzen für die HA-Konfiguration sich in einem Teilnehmerkonto mithilfe von gemeinsam genutzten Subnetzen befinden.
@@ -86,6 +95,7 @@ https://docs.netapp.com/us-en/cloud-manager-cloud-volumes-ontap/task-deploy-aws-
 
 
 
+[[new-aws-region-support]]
 === Neue Unterstützung für AWS Region
 
 Cloud Volumes ONTAP wird jetzt in der Region von AWS Jakarta unterstützt (AP-Südost-3).
@@ -94,6 +104,7 @@ https://bluexp.netapp.com/cloud-volumes-global-regions["Hier finden Sie die voll
 
 
 
+[[new-azure-region-support]]
 === Neue Unterstützung für Azure Region
 
 Cloud Volumes ONTAP wird jetzt in der Südostregion Azure Brasilien unterstützt.
@@ -102,6 +113,7 @@ https://bluexp.netapp.com/cloud-volumes-global-regions["Hier finden Sie die voll
 
 
 
+[[support-for-24-storage-vms-in-google-cloud]]
 === Unterstützung von 24 Storage-VMs in Google Cloud
 
 24 Storage VMs werden mit Cloud Volumes ONTAP nun in Google Cloud für die meisten Konfigurationen unterstützt.
@@ -112,6 +124,7 @@ https://bluexp.netapp.com/cloud-volumes-global-regions["Hier finden Sie die voll
 
 
 
+[[new-google-cloud-region-support]]
 === Neue regionale Unterstützung für Google Cloud
 
 Cloud Volumes ONTAP HA-Paare werden jetzt in Mailand (europa-West8) unterstützt.
@@ -120,6 +133,7 @@ https://bluexp.netapp.com/cloud-volumes-global-regions["Hier finden Sie die voll
 
 
 
+[[modifying-lif-services-for-new-storage-vms]]
 === Ändern von LIF-Services für neue Storage VMs
 
 Wenn Sie mit diesem Release eine neue Storage-VM auf einem Cloud Volumes ONTAP HA-Paar in AWS oder Azure erstellen, müssen Sie die Netzwerk-Service-Richtlinien für die Storage-VM ändern. Das Ändern der Services ist erforderlich, da Cloud Volumes ONTAP sicherstellen kann, dass die iSCSI-LIF für ausgehende Managementverbindungen verwendet werden kann.
@@ -134,18 +148,21 @@ Die Befehle, die Sie ausführen müssen, werden auf den folgenden Seiten angegeb
 
 
 
+[[new-unsupported-ontap-feature]]
 == Neue nicht unterstützte ONTAP Funktion
 
 Die neue in ONTAP 9.11.1 eingeführte Verifizierungsfunktion für mehrere Administratoren wird in Cloud Volumes ONTAP nicht unterstützt. Wenn Sie die Multi-Admin-Verifizierung auf Cloud Volumes ONTAP aktivieren, wird die Konfiguration nicht unterstützt.
 
 
 
+[[upgrade-notes]]
 == Upgrade-Hinweise
 
 Lesen Sie diese Hinweise, um mehr über das Upgrade auf diese Version zu erfahren.
 
 
 
+[[how-to-upgrade]]
 === Upgrade-Tipps
 
 Upgrades von Cloud Volumes ONTAP müssen von BlueXP abgeschlossen werden. Sie sollten kein Cloud Volumes ONTAP-Upgrade mit System Manager oder der CLI durchführen. Dies kann die Stabilität des Systems beeinträchtigen.
@@ -154,12 +171,14 @@ http://docs.netapp.com/us-en/cloud-manager-cloud-volumes-ontap/task-updating-ont
 
 
 
+[[supported-upgrade-path]]
 === Unterstützter Upgrade-Pfad
 
 Sie können ein Upgrade von Version 9.11.0 und Version 9.10.1 auf Cloud Volumes ONTAP 9.11.1 durchführen. Unter BlueXP werden Sie aufgefordert, qualifizierte Cloud Volumes ONTAP-Systeme auf diese Version zu aktualisieren.
 
 
 
+[[required-version-of-the-connector]]
 === Erforderliche Version des Connectors
 
 Der BlueXP-Connector muss Version 3.9.19 oder höher ausführen, um neue Cloud Volumes ONTAP 9.11.1-Systeme bereitzustellen und bestehende Systeme auf 9.11.1 zu aktualisieren.
@@ -169,6 +188,7 @@ TIP: Automatische Upgrades des Connectors sind standardmäßig aktiviert, sodass
 
 
 
+[[downtime]]
 === Ausfallzeit
 
 * Das Upgrade eines einzelnen Node-Systems nimmt das System für bis zu 25 Minuten offline, während dieser I/O-Unterbrechung erfolgt.
@@ -177,6 +197,7 @@ TIP: Automatische Upgrades des Connectors sind standardmäßig aktiviert, sodass
 
 
 
+[[upgrades-in-aws-with-c4-m4-and-r4-ec2-instance-types]]
 === Upgrades in AWS mit EC2-Instanztypen c4, m4 und R4
 
 In AWS werden die EC2-Instanztypen c4, m4 und R4 von neuen Cloud Volumes ONTAP-Implementierungen nicht mehr unterstützt. Wenn Sie ein System besitzen, das auf einem Instanztyp c4, m4 oder r4 ausgeführt wird, müssen Sie in der instanzfamilie c5, m5 oder r5 zu einem Instanztyp wechseln. Wenn Sie den Instanztyp nicht ändern können, müssen Sie vor dem Upgrade die erweiterte Netzwerkumgebung aktivieren.
