@@ -636,8 +636,6 @@
   <block id="2819feead2b07762a4465189ab8b2f52" category="paragraph-title">Gibt es bei einem HA-Paar das Limit für lizenzierte Kapazität pro Node oder für das gesamte HA-Paar?</block>
   <block id="7093c2c9844cf46dcd5d50c6d596d244" category="paragraph-title">Werden bei einem HA-Paar die gespiegelten Daten an das lizenzierte Kapazitätslimit gezählt?</block>
   <block id="40aa449308d0af16355f19e61ffe344b" category="paragraph">Nein, das tut es nicht. Die Daten in einem HA-Paar werden zwischen den Nodes synchron gespiegelt, sodass sie bei einem Ausfall in Google Cloud verfügbar sind. Wenn Sie beispielsweise eine 8-TB-Festplatte auf Node A erwerben, weist BlueXP auf Node B auch eine 8-TB-Festplatte zu, die für gespiegelte Daten verwendet wird. Während 16 TB Kapazität bereitgestellt wurde, zählt nur 8 TB für das Lizenzlimit.</block>
-  <block id="9889b7a9df56580016f59ccd942fb1d1" category="inline-link">Versionshinweise zu BlueXP</block>
-  <block id="619c180e46c9dec776a0347d35298e14" category="paragraph">Zusätzliche Funktionen und Erweiterungen sind ebenfalls in den neuesten Versionen von BlueXP verfügbar. Siehe<block ref="6872c7556ed1cb501f7ddf52354e86ee" category="inline-link-rx"></block> Entsprechende Details.</block>
   <block id="e31e3c79959ce68da0f39a39aabf0d65" category="section-title">9.11.1 P3 (19. Oktober 2022)</block>
   <block id="2055b625eee4dec23845f63c299f5cc8" category="paragraph">Der 9.11.1 P3-Patch ist jetzt für Cloud Volumes ONTAP für alle Cloud-Provider verfügbar, wenn Sie über einen Connector mit Version 3.9.22 oder höher verfügen. BlueXP fordert Sie auf, Ihre vorhandenen Systeme auf diese Patch-Version zu aktualisieren.</block>
   <block id="4c7cf73669136d536c96ca7317eb5ceb" category="inline-link">Zeigen Sie die Liste der im P3-Patch fixierten Fehler an</block>
@@ -711,4 +709,11 @@
   <block id="5a94f18247116693735ff13d8eeaa964" category="paragraph"><block ref="5a94f18247116693735ff13d8eeaa964" category="inline-link-rx"></block></block>
   <block id="c1a328cf0660e851f6654745d3aca99e" category="paragraph"><block ref="c1a328cf0660e851f6654745d3aca99e" category="inline-link-rx"></block></block>
   <block id="fb83bdf454bf964031306f46d967b051" category="paragraph">Die in der folgenden Tabelle aufgeführten Bandbreiten entsprechen den dokumentierten AWS-Grenzwerten für jeden Instanztyp. Diese Grenzwerte stimmen nicht vollständig mit dem überein, was Cloud Volumes ONTAP bereitstellen kann. Für die erwartete Leistung siehe <block ref="f9e25e1e3616de01564541c204317f8f" category="inline-link-rx"></block>.</block>
+  <block id="117bdbda976fe8b3212bc3b6327a0a1b" category="inline-link">Cloud Volumes ONTAP</block>
+  <block id="7cf7a992b100434a4b9392e0f02faba3" category="paragraph">Die neuesten Versionen von NetApp Console umfassen zudem zusätzliche Funktionen und Erweiterungen. Einzelheiten enthält die<block ref="56e5ce972271b4b4616ecc1db39a9778" category="inline-link-rx"></block>.</block>
+  <block id="d463220f4236f1f4e8093aab7e58879e" category="section-title">9.11.1P20HF1 (7. Dezember 2026)</block>
+  <block id="4f0adf0caa6c109f62bd061814c14444" category="paragraph">Der 9.11.1 P20HF1 Patch ist jetzt für Cloud Volumes ONTAP für alle Cloud-Provider verfügbar. Dieser Patch ist mit ONTAP hotfix für 9.11.1 kompatibel.</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">Für Ihre Cloud Volumes ONTAP Systeme erhalten Sie möglicherweise in der Console eine Aufforderung zum Upgrade auf diesen Hotfix. Dieser Hotfix wird jedoch nur unterstützt, wenn die Version des Console Agent 4.12.0 oder höher ist. Wenn die Version des Console Agent älter als 4.12.0 ist, kann die Aufforderung ignoriert werden.</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console Agent 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
